@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.unlimitedemailfinder/unlimitedemailfinder",
+  "title": "Unlimited Email Finder",
+  "description": "Find work email addresses from your AI on a fixed monthly plan. Every plan is unlimited.",
+  "version": "1.0.0",
+  "websiteUrl": "https://unlimitedemailfinder.com/integrations",
+  "icons": [
+    { "src": "https://unlimitedemailfinder.com/brand/icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
+    { "src": "https://unlimitedemailfinder.com/brand/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.unlimitedemailfinder.com/mcp" }
+  ]
+}
